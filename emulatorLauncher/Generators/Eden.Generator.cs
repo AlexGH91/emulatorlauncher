@@ -403,6 +403,10 @@ namespace EmulatorLauncher
             if (SystemConfig.getOptBoolean("eden_custom_config"))
                 return;
 
+            // KeepUserConfig: keep the user's per-game configs active (unless eden_custom_config is set explicitly)
+            if (KeepUserConfig && !SystemConfig.isOptSet("eden_custom_config"))
+                return;
+
             foreach (string file in Directory.GetFiles(customPath, "*.ini").Where(f => f.EndsWith(".ini", StringComparison.OrdinalIgnoreCase)))
             {
                 if (!HasCustomSettings(file))

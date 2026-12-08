@@ -22,7 +22,7 @@ Both options can be combined: with both enabled RetroBat does not touch the emul
 | Emulator | Still written by RetroBat | Left untouched |
 |---|---|---|
 | PCSX2 | pads, guns, wheels | rest of `PCSX2.ini` (namco2x6 arcade excluded) |
-| Eden | controls | rest of `qt-config.ini` |
+| Eden | controls | rest of `qt-config.ini`, per-game custom configs kept active |
 | RPCS3 | `input_configs` | `config.yml`, `vfs.yml`, GUI settings, per-game custom configs kept active |
 | DuckStation | pads, guns, mouse | rest of `settings.ini`, no bezel / ReShade injection |
 | PPSSPP | `controls.ini` | `ppsspp.ini` |
